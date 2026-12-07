@@ -20,3 +20,7 @@ deleteTaskButton.addEventListener("click", () => {
   }
 });
 let number = 1;
+
+if (tasksList.length > 0) {
+  console.log("User logged in");
+}
