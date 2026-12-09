@@ -9,7 +9,7 @@ addTaskButton.addEventListener("click", () => {
   if (taskText !== "") {
     tasksList.push(taskText);
   } else {
-    alert("");
+    alert("Please enter a task before adding.");
   }
   addTaskInput.value = "";
 });
